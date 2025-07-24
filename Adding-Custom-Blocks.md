@@ -40,29 +40,6 @@ blocks.push(
     )
 );
 ```
-
----
-
-### Adding Arguments
-
-Arguments are defined as objects within the `arguments` parameter.  
-For more advanced usage, use `registerArgument()` (see next page).
-
-**Simple Example:**
-```js
-blocks.push(
-    registerBlock(
-        'PRINT_NAME',
-        Scratch.BlockType.COMMAND,
-        'Say hello to [NAME]',
-        false,
-        {
-            NAME: { type: Scratch.ArgumentType.STRING, defaultValue: 'Linux' }
-        }
-    )
-);
-```
-
 ---
 
 ### Block Types
