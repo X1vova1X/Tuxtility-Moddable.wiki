@@ -1,4 +1,4 @@
-## **Page 1: Introduction & Concepts**
+## **Introduction & Concepts**
 
 ### What is Tuxtility Moddable?
 
