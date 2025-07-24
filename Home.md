@@ -5,6 +5,6 @@
 > 1. Introduction & Concepts
 > 2. Adding Custom Blocks
 > 3. Custom Inputs & Menus
-> 4. TPM: Tuxtility Permission Manager
+> 4. TPM - Tuxtility Permission Manager
 > 5. Block Implementation
 > 6. Best Practices & Examples
