@@ -8,4 +8,3 @@
 > 4. TPM: Tuxtility Permission Manager
 > 5. Block Implementation
 > 6. Best Practices & Examples
-> 7. Troubleshooting & FAQ
